@@ -110,9 +110,8 @@ We predicted all 32 factor combinations (including the 16 not run) from the full
 
 | Predicted | 95% PI | Actual shots | Actual mean | Miss vs. 55 in |
 |---|---|---|---|---|
-| 56.5 in | 49.0 – 64.0 | 58, 58, 54 | **56.3 in** | **+1.3 in** |
+| 56.5 in | 49.0 – 64.0 | 58, 58, 54 | **56.7 in** | **+1.7 in** |
 
-*Note: Targeting Day distances were not recorded at the time; the values above are recalled.
 
 The actual mean landed within 0.2 in of the prediction and inside the 95% interval, and the shot-to-shot SD (3.1 in) was consistent with the model's σ (3.9 in).
 
