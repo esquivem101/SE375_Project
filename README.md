@@ -2,7 +2,9 @@
 
 **Team:** CDT Emma Esquivel, CDT Ethan Washington | **Section:** H1 | **Instructor:** LTC Krueger
 
-**Project presentation video:** [LINK TO VIDEO]
+**Project presentation video:** https://teams.microsoft.com/l/meetingrecap?driveId=b%215ReIUa1bwk6zSq5kk6fS3tkv0oHAZCxDhdkHDgm-pE23qx5f_cZfSYEa3CZm2VFA&driveItemId=012V3CJGIFIPKMKCDGERGL2PCX6DBEIT5R&sitePath=https%3A%2F%2Fusarmywestpoint-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Femma_esquivel_westpoint_edu%2FIQAFQ9TFCGYkTL08V_DCRE-xAWBU-68jKaW663j7In6OzEI&fileUrl=https%3A%2F%2Fusarmywestpoint-my.sharepoint.com%2Fpersonal%2Femma_esquivel_westpoint_edu%2FDocuments%2FRecordings+1%2FCall+with+Washington%2C+Ethan+A+CDT+2028-20261206_215836-Meeting+Recording.mp4%3Fweb%3D1&threadId=19%3A42c13291-4375-42e4-a703-38de014a1fa1_f5515f9b-1f52-4e02-a015-8e9ca2e82729%40unq.gbl.spaces&organizerId=f5515f9b-1f52-4e02-a015-8e9ca2e82729&tenantId=99ff8811-3517-40a9-bf10-45ea0a321f0b&callId=a83dd103-105c-479b-b90f-b2e6904ff628&threadType=OneOnOneChat&meetingType=Adhoc&subType=RecapSharingLink_RecapCore&recapType=RecordingAndTranscript
+
+
 
 ---
 
